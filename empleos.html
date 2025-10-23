@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevJobs - Encuentra tu próximo trabajo</title>
+  <link rel="stylesheet" href="estilos/empleos.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo"></h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href=".">Empresas</a>
+        <a href=".">Empleos</a>
+        <a href=".">Salarios</a>
+        <button class="btn-cv">Subir CV</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Encuentra tu próximo trabajo</h2>
+    <p>Explora miles de oportunidades en el sector tecnológico.</p>
+
+    <div class="buscador">
+      <input type="text" placeholder="Buscar trabajos, empresas o habilidades">
+      <select>
+        <option>Tecnología</option>
+        <option>Diseño</option>
+        <option>Marketing</option>
+      </select>
+      <select>
+        <option>Tipo de contrato</option>
+        <option>Tiempo completo</option>
+        <option>Medio tiempo</option>
+      </select>
+      <select>
+        <option>Nivel de experiencia</option>
+        <option>Junior</option>
+        <option>Senior</option>
+      </select>
+      <button class="btn-buscar">Buscar</button>
+    </div>
+  </section>
+
+  <main class="resultados">
+    <h3>Resultados de búsqueda</h3>
+
+    <div class="card">
+      <div>
+        <h4>Ingeniero de Software</h4>
+        <p><strong>Tech Solutions Inc. | Remoto</strong></p>
+        <p>Se busca ingeniero de software con experiencia en Java y conocimiento en AWS. Inglés B1 o superior.</p>
+      </div>
+      <button class="btn-aplicar"><a href="detalles-empleo.html">Aplicar</button></a>
+    </div>
+
+    <div class="card">
+      <div>
+        <h4>Analista de Datos</h4>
+        <p><strong>DataCorp | Ciudad de México</strong></p>
+        <p>Responsable del análisis y visualización de datos para mejorar la toma de decisiones del negocio.</p>
+      </div>
+      <button class="btn-aplicar">Aplicar</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <h4>Desarrollador de Aplicaciones Móviles</h4>
+        <p><strong>AppFactory | Buenos Aires</strong></p>
+        <p>Buscamos desarrollador con experiencia en Android y iOS. Conocimientos en Flutter son una ventaja.</p>
+      </div>
+      <button class="btn-aplicar">Aplicar</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <h4>Ingeniero de DevOps</h4>
+        <p><strong>CloudNet | Bogotá</strong></p>
+        <p>Encargado de automatizar y mejorar los procesos de desarrollo y despliegue. Experiencia con Docker y Kubernetes.</p>
+      </div>
+      <button class="btn-aplicar">Aplicar</button>
+    </div>
+
+    <div class="paginacion">
+      <button class="activo">1</button>
+      <button>2</button>
+      <button>3</button>
+      <button>4</button>
+      <button>›</button>
+    </div>
+  </main>
+
+</body>
+</html>
